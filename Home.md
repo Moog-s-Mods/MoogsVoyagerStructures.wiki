@@ -43,4 +43,4 @@ All structures:
 38. treemonument
 39. villagerstatue
 40. warpedhouse
-41. well hello
+41. well
