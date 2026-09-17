@@ -1,5 +1,7 @@
 Welcome to the Moog's Vanilla Structures wiki!
 
+This has been replaced with our structure previews website: [link](https://previews.moogsmods.com/)
+
 see images here >https://github.com/FinnSetchell/MoogsVanillaStructuresV2/wiki/Images
 
 Total: 87
